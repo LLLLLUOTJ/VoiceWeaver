@@ -20,6 +20,10 @@ wandb/
 tensorboard/
 tmp/
 
+# local-only datasets
+data/prts_voice/
+data/prts_voice*/
+
 # external repos cloned by bootstrap
 CosyVoice/
 
