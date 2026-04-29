@@ -1,0 +1,54 @@
+# local envs and caches
+.env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+
+# logs and runtime state
+*.log
+*.pid
+logs/
+
+# generated outputs / experiments
+outputs/
+checkpoints/
+artifacts/
+runs/
+wandb/
+tensorboard/
+tmp/
+
+# external repos cloned by bootstrap
+CosyVoice/
+
+# model weights and downloaded payloads
+pretrained_models/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.plan
+*.bin
+*.gguf
+*.zip
+*.tar
+*.tar.gz
+
+# generated media
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.mp4
+*.mov
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
